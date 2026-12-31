@@ -1,6 +1,6 @@
 # Istiqamah — Privacy Policy
 
-_Last updated: 6 December 2026_
+_Last updated: 31 December 2026_
 
 Istiqamah is a personal companion for prayer, Quran, adhkar and other acts of
 worship. It is built so that what you record stays with you. This policy
@@ -40,9 +40,10 @@ the rounded coordinates under its own privacy policy.
 you turn on "Update in the background" and allow location "all the time", the
 phone checks about once an hour, and when other apps request a position, whether you have moved
 more than about 3 km. If you have, prayer times, reminders and the home-screen
-widget are updated. The position is used only on your phone. You can turn
-this off at any time in Settings › Prayer times, or by taking away the
-permission in your phone's settings.
+widget are updated. The position is used on your phone and is not sent to us;
+the name of the new city is looked up as described above. You can turn this
+off at any time in Settings › Prayer times, or by taking away the permission
+in your phone's settings.
 
 **AI assistance (optional, off by default).** If you turn on AI assistance,
 you enter your own API key for Anthropic or for an OpenAI-compatible service
